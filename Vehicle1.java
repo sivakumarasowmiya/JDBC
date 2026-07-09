@@ -59,7 +59,6 @@ public class Vehicle1 {
 
                 break;
 
-            // GET ALL
             case 2:
 
                 Statement st = con.createStatement();
@@ -163,7 +162,6 @@ public class Vehicle1 {
 
                 break;
 
-            // DELETE
             case 6:
 
                 System.out.print("Enter Vehicle ID: ");
